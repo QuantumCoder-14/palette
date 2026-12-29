@@ -44,3 +44,9 @@ Pages → Deploy from a branch → `main` → `/ (root)`**.
 ## Licence
 
 MIT with Commons Clause. Copyright (c) 2026 Siddhant Neekhra. See [LICENSE.md](LICENSE.md).
+
+## What changed in 1.1
+
+**Harmonies** — complementary, analogous, triadic and split-complementary, computed by rotating
+the hue in HSL and shown as clickable swatches. **CSS variables** — a ready `:root` block with
+the colour and a nine-step tint scale, regenerated as you pick.
